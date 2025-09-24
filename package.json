@@ -1,0 +1,26 @@
+{
+  "name": "ovrizon",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "install": "cd server && npm install && cd ../client && npm install",
+    "start": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start:prod": "concurrently \"npm --prefix server start\" \"npm --prefix client run build && npm --prefix client run preview\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aman6750/ovrizon-frontend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aman6750/ovrizon-frontend/issues"
+  },
+  "homepage": "https://github.com/aman6750/ovrizon-frontend#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
